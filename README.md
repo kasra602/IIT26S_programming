@@ -28,3 +28,8 @@ W5_7: https://github.com/kasra602/Python_programming_W5_7
 W6_5: https://github.com/kasra602/Python_programming_W6_5
 
 W6_6: https://github.com/kasra602/Python_programming_W6_6
+
+
+W7_4: https://github.com/kasra602/Python_programming_W7_4
+
+W7_5: https://github.com/kasra602/Python_programming_W7_5
