@@ -33,7 +33,7 @@ def displayTimestamps(timestamps):
         price_str = "{0:.2f}".format(stamp.price)
         cons_str = "{0:.2f}".format(stamp.consumption)
         total_str = "{0:.2f}".format(total)
-        print("- " + stamp.weekday + " " + stamp.hour + ":00, price " + price_str + ", consumption " + cons_str + " kWh, total " + total_str + " €")
+        print("- " + stamp.weekday + " " + stamp.hour + ":00, price " + price_str + ", consumption " + cons_str + " kwh, total " + total_str + " €")
     return None
 def main():
     print("Program starting.")
